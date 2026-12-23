@@ -5,6 +5,14 @@ I like building things where physics, data and music meet.
 
 Most of my code is private for now. I plan to open source many of these projects once they are on point. Until then, here is a look at what I'm working on.
 
+## A synthesizer made of physics
+
+![The plugin playing a steady tone: controls on the left, the row of rotating arrows and their motion over time on the right](img/synth.gif)
+
+An audio plugin that makes sound by simulating a row of rotating arrows, each pulling on its neighbours.
+Send audio in and it works as an effect; play notes and it becomes an instrument.
+Here it holds one steady tone: the arrows turn at the top right, and the stripes below show their motion over time.
+
 ## Teaching a computer how techno is arranged
 
 ![Generated techno arrangement: ten instrument rows over 168 bars, from intro to outro](img/arrangement.png)
